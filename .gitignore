@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Allow folder model/
+!model/
+!model/**
+
+# But ignore pycache inside model
+model/__pycache__/
+model/*.pyc
